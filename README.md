@@ -1,43 +1,66 @@
 # Hi there, I'm Elisha Lucero! 👋
 
-**BS Information Technology Student | Frontend Developer | UI/UX Design Enthusiast**
+**BS Information Technology Student | Aspiring Web Developer | UI/UX Design Enthusiast**
 
-I am an Information Technology undergraduate at Cebu Technological University – Main Campus, with an interest in frontend web development and UI/UX design. I enjoy creating user-friendly interfaces, designing application prototypes, and developing web-based systems that address real-world needs.
+I'm a fourth-year Bachelor of Science in Information Technology student at **Cebu Technological University – Main Campus**, with experience in frontend and backend development through academic projects. I enjoy building web-based applications, creating user-friendly interfaces, and developing system functionalities that address real-world needs.
 
-I also have experience in project management and technical documentation through academic projects. I'm continuously learning and improving my skills while exploring new technologies and development practices.
+My primary focus is frontend development using React, JavaScript, HTML, and CSS. I also have experience modifying Python backend code, working with SQL databases, and contributing to application functionality. Additionally, I have experience in UI/UX design, project coordination, and technical documentation.
+
+I'm continuously improving my technical skills, exploring new technologies, and looking forward to gaining professional experience in the IT industry.
 
 📍 Cebu City, Philippines
 
+📫 **Email:** [elishalucero611@gmail.com](mailto:elishalucero611@gmail.com)
+
+🌐 **Portfolio:** [Visit My Portfolio](https://elisha-lucero-portfolio.vercel.app/)
+
 ## 🚀 About Me
 
-🎓 **Currently:** 4th-year BS Information Technology Student (Expected Graduation: July 2027)
+🎓 **Education:** 4th-year BS Information Technology Student at Cebu Technological University (Expected Graduation: July 2027)
 
-💻 **Focus:** Frontend Web Development and UI/UX Design
+💻 **Development:** Frontend and backend web development, with a stronger focus on React and frontend development.
 
-🎨 **Design:** Creating application interfaces, wireframes, and prototypes using Figma.
+🎨 **UI/UX Design:** Creating user interfaces, wireframes, and prototypes using Figma.
 
-📋 **Experience:** Frontend development, project management, system documentation, and application design.
+🗄️ **Database:** Basic experience with SQL queries, CRUD operations, and relational databases.
 
-🌱 **Currently Learning:** Improving my frontend development skills and exploring new web technologies.
+📋 **Project Experience:** Academic system development, project coordination, application functionality, and technical documentation.
 
-📫 **How to reach me:** [elishalucero611@gmail.com](mailto\:elishalucero611@gmail.com)
+🌱 **Currently Learning:** Improving my web development skills and exploring new technologies and development practices.
 
 ## 🛠️ Technical Skills
 
-**Frontend Development:**
-HTML • CSS • JavaScript • React
+**Frontend Development**
+- HTML, CSS, JavaScript
+- React
+- Responsive Web Design
+- User Interface Development
 
-**UI/UX Design:**
-Figma • Wireframing • Prototyping • User Interface Design
+**Backend Development**
+- Python
+- Application Logic
+- Backend Functionality
 
-**Programming & Databases:**
-Python (Basic) • SQL (Basic)
+**Database Management**
+- SQL
+- CRUD Operations
+- Database Relationships
 
-**Tools & Platforms:**
-Git • GitHub • Visual Studio Code
+**UI/UX Design**
+- Figma
+- Wireframing and Prototyping
+- User Interface Design
+- Usability Improvements
 
-**Other Skills:**
-Project Management • Technical Documentation • Team Collaboration
+**Tools & Platforms**
+- Git and GitHub
+- Visual Studio Code
+
+**Other Skills**
+- Technical Documentation
+- System Requirements
+- Project Coordination
+- Team Collaboration
 
 ## 💻 Featured Projects
 
@@ -45,30 +68,31 @@ Project Management • Technical Documentation • Team Collaboration
 
 **Project Manager | Frontend Developer | Documentation (2026)**
 
-- Led and coordinated the development team throughout the project.
-- Contributed to frontend development by creating web page layouts and implementing interface features.
-- Designed and refined user interfaces to improve usability.
-- Prepared project documentation, including system requirements and workflows.
-- Participated in system planning and feature discussions.
+- Coordinated team tasks and monitored project progress.
+- Contributed to frontend development by creating website layouts and implementing system features.
+- Participated in application functionality and data management.
+- Assisted in system planning and feature discussions.
+- Prepared system requirements, workflows, and technical documentation.
 
 ### 🧠 MindPulse – AI-Based Emotional Stress Detection System Using Facial Analysis
 
-**Hacker / Programmer | Frontend Development & UI/UX Design (2026)**
+**Programmer | Frontend Development & UI/UX Design (2026)**
 
-- Contributed to the programming and development of the system.
-- Developed and maintained web page layouts and frontend features.
-- Designed application screens and created interface prototypes.
-- Participated in reviewing and refining application features.
+- Contributed to frontend development and application functionality.
+- Modified Python code and participated in backend-related programming tasks.
+- Designed application screens, user interface layouts, and prototypes.
+- Assisted in reviewing system functionality and improving usability.
 - Collaborated with teammates throughout the development process.
 
 ## 🎯 Areas of Interest
 
-- Frontend Web Development
+- Web Development
+- Frontend and Backend Development
+- Software Development
 - UI/UX Design
-- Web Application Development
-- Software Quality and User Experience
+- Software Testing and Quality Assurance
 - Continuous Learning and Professional Growth
 
 ---
 
-✨ Feel free to explore my repositories and check out the projects I've been working on. I'm always open to learning, collaborating, and building something meaningful!
+✨ Feel free to explore my repositories and check out my projects. I'm always open to learning, collaborating, and building meaningful applications!
