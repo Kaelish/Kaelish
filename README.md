@@ -30,37 +30,17 @@ I'm continuously improving my technical skills, exploring new technologies, and 
 
 ## 🛠️ Technical Skills
 
-**Frontend Development**
-- HTML, CSS, JavaScript
-- React
-- Responsive Web Design
-- User Interface Development
+**Frontend Development:** HTML, CSS, JavaScript, React, Responsive Web Design, UI Components
 
-**Backend Development**
-- Python
-- Application Logic
-- Backend Functionality
+**Backend Development:** Python, Application Logic, Backend Functionality
 
-**Database Management**
-- SQL
-- CRUD Operations
-- Database Relationships
+**Database Management:** SQL, CRUD Operations, Database Relationships, Basic Queries
 
-**UI/UX Design**
-- Figma
-- Wireframing and Prototyping
-- User Interface Design
-- Usability Improvements
+**UI/UX Design:** Figma, Wireframing, Prototyping, Usability Improvements
 
-**Tools & Platforms**
-- Git and GitHub
-- Visual Studio Code
+**Tools:** Git, GitHub, Visual Studio Code
 
-**Other Skills**
-- Technical Documentation
-- System Requirements
-- Project Coordination
-- Team Collaboration
+**Other Skills:** Technical Documentation, System Requirements, Project Coordination, Teamwork
 
 ## 💻 Featured Projects
 
